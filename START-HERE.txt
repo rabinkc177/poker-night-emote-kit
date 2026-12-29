@@ -1,0 +1,100 @@
+============================================================
+POKER NIGHT — 30-SECOND GUIDE (SUPER EASY AUTOPILOT MODE!)
+============================================================
+
+Thanks so much for helping generate emotes for Poker Night!
+You do NOT have to copy-paste 36 prompts, and you do NOT have to
+do everything at once. Even just Batch 1 (3–4 images) or a handful
+whenever you have free ChatGPT Plus quota is awesome!
+
+------------------------------------------------------------
+STEP 1 — UPLOAD 3 FILES TO CHATGPT PLUS
+------------------------------------------------------------
+1. Open a fresh ChatGPT Plus chat.
+2. Drag and drop THESE 3 FILES from this folder into ChatGPT:
+     - CHATGPT-AUTOPILOT-GUIDE.md
+     - 1-style-references.png
+     - 2-approved-examples.png
+3. Send this ONE short message:
+
+   Read CHATGPT-AUTOPILOT-GUIDE.md and study the 2 reference
+   images I uploaded. Follow every rule strictly and generate
+   Emote #1 now. Wait for me to say "next", "redo", or
+   "export zip" after each image.
+
+------------------------------------------------------------
+STEP 2 — JUST TYPE "next" ONE BY ONE!
+------------------------------------------------------------
+- ChatGPT will generate Emote #1 (clap) immediately.
+- If it looks good: download it (or keep going) and type:
+      next
+- If something looks off (e.g. accidental card border or bubble):
+      redo — remove the frame, keep background transparent
+- If you want to skip one:
+      skip
+- If you hit your ChatGPT Plus limit or want to stop:
+  JUST STOP! Next time (even in a new chat), upload the same
+  3 files and say:
+      Read CHATGPT-AUTOPILOT-GUIDE.md and study the 2 reference
+      images. Start at Emote #5 and go one by one.
+
+------------------------------------------------------------
+STEP 3 — SEND THE IMAGES BACK
+------------------------------------------------------------
+Option A (Fastest — auto game-ready ZIP inside ChatGPT):
+  When you're done for the day, type:
+      export zip
+  If ChatGPT gives you a link to "poker-night-emotes-ready.zip",
+  just send that 1 ZIP file!
+
+Option B (Easiest if Python export isn't available):
+  1. Click Download on each image ChatGPT made.
+  2. Rename each file to the name ChatGPT printed (clap.png,
+     fire.png, cheers.png, etc.).
+  3. Put them in a folder/ZIP and send via Google Drive, Discord,
+     Email, or WhatsApp "Document/File".
+     *** IMPORTANT: Do NOT send as normal WhatsApp/SMS photos!
+     Chat apps compress photos to JPG and erase transparency. ***
+
+------------------------------------------------------------
+PROGRESS CHECKLIST (Stop & send after ANY batch!)
+------------------------------------------------------------
+BATCH 1 — TOP PRIORITY (3–4 images)
+  [ ] #1  clap
+  [ ] #2  fire
+  [ ] #3  cheers
+  [ ] #4  cheers-hands (optional hands-only alt)
+
+BATCH 2 — FAN FAVORITES (5 images)
+  [ ] #5  q-hearts-give
+  [ ] #6  q-hearts-dagger
+  [ ] #7  k-cat-blade
+  [ ] #8  cat-scratch
+  [ ] #9  king-shades
+
+BATCH 3 — MORE PACK 1 CARD EMOTES (8 images)
+  [ ] #10 cat-diamond-net
+  [ ] #11 cat-wagon-haul
+  [ ] #12 outlaw-gun
+  [ ] #13 kite-chill
+  [ ] #14 skier-dodge
+  [ ] #15 samurai-draw
+  [ ] #16 kumari-bless
+  [ ] #17 harlequin-laugh
+
+BATCH 4 — THROWABLES & SHARED OVERLAYS (7 images)
+  [ ] #18 yarn
+  [ ] #19 fish
+  [ ] #20 toy-mouse
+  [ ] #21 poker-shades
+  [ ] #22 claw-slash
+  [ ] #23 heart-burst
+  [ ] #24 spark-glint
+
+BATCH 5 — BONUS POKER TABLE EMOTES (12 images — optional!)
+  [ ] #25 all-in          [ ] #31 ice-cold
+  [ ] #26 bluff-wink      [ ] #32 chef-kiss
+  [ ] #27 slow-roll-peek  [ ] #33 shrug
+  [ ] #28 facepalm        [ ] #34 sleepy-yawn
+  [ ] #29 salty-cry       [ ] #35 money-eyes
+  [ ] #30 crown-tip       [ ] #36 poker-chips-rain
