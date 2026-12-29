@@ -1,7 +1,7 @@
 # Poker Night — ChatGPT Plus Emote Art Kit
 
 ### 1-Click Download (Everything You Need in 1 ZIP — 1.5 MB)
-👉 **[Download `poker-night-emote-kit-for-friend.zip`](https://github.com/rabinkc177/poker-night-emote-kit/releases/latest/download/poker-night-emote-kit-for-friend.zip)**
+👉 **[Download `poker-night-emote-kit-for-friend.zip`](https://github.com/rabinkc177/poker-night-emote-kit/raw/main/poker-night-emote-kit-for-friend.zip)**
 
 No coding, no GitHub account, and **no need to do all 36 emotes at once!** Even just **Batch 1 (3 images)** or a handful whenever you have free ChatGPT Plus image generations is a huge help.
 
@@ -9,7 +9,7 @@ No coding, no GitHub account, and **no need to do all 36 emotes at once!** Even 
 
 ## How to Use (Autopilot One-by-One Mode — 30 Seconds!)
 
-1. **Download & unzip** [`poker-night-emote-kit-for-friend.zip`](https://github.com/rabinkc177/poker-night-emote-kit/releases/latest/download/poker-night-emote-kit-for-friend.zip).
+1. **Download & unzip** [`poker-night-emote-kit-for-friend.zip`](https://github.com/rabinkc177/poker-night-emote-kit/raw/main/poker-night-emote-kit-for-friend.zip).
 2. Open a fresh **ChatGPT Plus** chat and drag-and-drop **these 3 files** into the chat:
    - `CHATGPT-AUTOPILOT-GUIDE.md`
    - `1-style-references.png`
